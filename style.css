@@ -1,0 +1,152 @@
+body {
+    padding: 0;
+    border: 0;
+    margin: 0;
+    /* overflow-x: hidden; */
+    background-color: rgb(66, 66, 66);
+}
+
+
+.header{
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    border: 0;
+    padding: 8px;
+    margin-bottom: 150px;
+    /* height: 10vh; */
+    /* width: 100vh; */
+    background-color: rgb(66, 66, 66);
+    font-size: 11px;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+.itens-header:hover{
+    cursor: pointer;
+    text-decoration: underline;
+    transition: 300ms;
+}
+
+#foto-usuario{
+    box-sizing: border-box;
+    border-radius: 150px;
+    height: 25px;
+
+}
+
+#icon-apps{
+    height: 20px;
+    box-sizing: border-box;
+}
+
+.conteudo-principal{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    justify-items: center;
+}
+
+#logo-google{
+    box-sizing: border-box;
+    height: 100px;
+    width: 45vh;
+}
+
+.logo{
+    justify-content: center;
+}
+
+.barra-pesquisa{
+    background-color: gray;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.336);
+    border-color: rgba(235, 235, 235, 0.295);
+    padding: 5px;
+    width: 590px;
+    margin-top: 17px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+#btn-mais{
+    color: white;
+    font-size: 25px;
+}
+
+.icons-barra-pesquisa:first-child{
+    margin-right: auto;
+}
+
+#btn-teclado{
+    width: 20px;
+    color: white;
+}
+
+#btn-microfone{
+    width: 20px;
+}
+
+#btn-camera{
+    width: 20px;
+}
+
+.pesquisa-google-sorte{
+    display: flex;
+    gap: 10px;
+}
+
+.itens-pesquisa-google-sorte{
+    background-color: rgb(48, 46, 46);
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 10px;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+footer{
+    background-color: #f2f2f2; /* Cor cinza padrão do Google */
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #ffffff;
+    width: 100%;
+    position: absolute;
+    bottom: 0; /* Joga o footer para o final da página */
+    left: 0;
+    background-color: rgb(39, 38, 38);
+}
+
+.footer-linhas-pais {
+    padding: 15px 30px;
+    border-bottom: 1px solid #dadce0; /* Linha fina divisória */
+}
+
+/* Linha 2: Onde a mágica do alinhamento acontece */
+.footer-linhas-links {
+    display: flex;
+    justify-content: space-between; /* Empurra um bloco para cada ponta extrema */
+    flex-wrap: wrap; /* Garante que quebre linha em telas de celular */
+    padding: 15px 30px;
+}
+
+.links-esquerda, .links-direita {
+    display: flex;
+    gap: 27px; /* Espaçamento idêntico entre cada link */
+}
+
+/* Estilização dos links para tirar o sublinhado padrão */
+.footer a {
+    color: #70757a;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline; /* Efeito de riscar embaixo ao passar o mouse */
+}
